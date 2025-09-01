@@ -76,5 +76,5 @@ footer {
 
   header, main, .right, .left, footer {
         width: 100%;
-        height: 25%;
+        /* height: 25%; */
     }
